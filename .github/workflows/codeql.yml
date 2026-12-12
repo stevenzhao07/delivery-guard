@@ -19,12 +19,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4.4.0 # v4 (pinned)
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v4
+        uses: github/codeql-action/init@v4.39.6
         with:
           languages: python
       - name: Autobuild
-        uses: github/codeql-action/autobuild@v4
+        uses: github/codeql-action/autobuild@v4.39.6
       - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@v4
+        uses: github/codeql-action/analyze@v4.39.6
         with:
           category: "/language:python"
