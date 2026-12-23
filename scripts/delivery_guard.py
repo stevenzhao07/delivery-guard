@@ -88,7 +88,7 @@ def read_artifact(path: Path) -> tuple[Optional[bytes], Optional[str]]:
 
 
 # ---------------------------------------------------------------------------
-# 17 道门禁（GATES 注册表）
+# 18 道门禁（GATES 注册表；第 18 道 clef_semantic_risk 为可选增强，无凭证时记 N/A）
 # 每个门禁: (name, predicate) -> predicate(text, raw, path) -> (passed, detail)
 # text 可能为 None（二进制产物）；此时基于文本的校验自动判为 N/A（通过，但注明）。
 # ---------------------------------------------------------------------------
