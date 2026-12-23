@@ -2,8 +2,8 @@
   "id": "delivery-guard",
   "stage": "G",
   "stage_name": "AI 治理层",
-  "title": "医疗 AI / 医疗器械交付物门禁（17 道门禁 + 双 SHA-256 指纹权属台账）",
-  "description": "Pluggable module operationalizing MedXpert's AI delivery governance: 17 delivery gates checked before release.",
+  "title": "医疗 AI / 医疗器械交付物门禁（18 道门禁，含 1 道可选 + 双 SHA-256 指纹权属台账）",
+  "description": "Pluggable module operationalizing MedXpert's AI delivery governance: 18 delivery gates checked before release, one of them optional (reports N/A offline).",
   "triggers": {
     "keywords": [
       "delivery",
@@ -43,6 +43,6 @@
   "entry": "scripts/delivery_guard.py",
   "deps": [],
   "generated_by": "lgd-skeleton/1.0 (manual port from rea scaffold)",
-  "idea": "医疗 AI 交付门禁：17 道门禁 + 双 SHA-256 指纹权属台账",
+  "idea": "医疗 AI 交付门禁：18 道门禁，含 1 道可选 + 双 SHA-256 指纹权属台账",
   "extension_note": "新增能力只需在主体代码注册表加一行，无需改主流程。"
 }
