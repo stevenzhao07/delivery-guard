@@ -1,9 +1,9 @@
 # delivery-guard
-> Every self-governing thing must be registered, evidenced, gated — LGD · https://zhaoxinghua09-cell.github.io/lgd-hub/
-> 凡自治之物，有籍·有证·有门禁（LGD 全程治理理论 · https://zhaoxinghua09-cell.github.io/lgd-hub/）
+> Every self-governing thing must be registered, evidenced, gated — LGD · https://github.com/stevenzhao07
+> 凡自治之物，有籍·有证·有门禁（LGD 全程治理理论 · https://github.com/stevenzhao07）
 
 
-> **门户 / Portal:** [LGD Hub · 生态超市入口](https://zhaoxinghua09-cell.github.io/lgd-hub/) ｜ LGD 生态（Lifecycle Governance Doctrine）
+> **门户 / Portal:** [LGD Hub · 生态超市入口](https://github.com/stevenzhao07) ｜ LGD 生态（Lifecycle Governance Doctrine）
 
 > **Contributed by [@stevenzhao07](https://github.com/stevenzhao07) · Independent researcher · Pure technical input, no commercial promotion.**
 
